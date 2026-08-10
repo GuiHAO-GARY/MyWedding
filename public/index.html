@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4eee6">
+  <title>桂昊 & 冷月霜的婚礼请柬</title>
+  <meta name="description" content="桂昊 与 冷月霜 诚邀您出席我们的婚礼，点击查看详情">
+
+  <!-- 微信/社交分享卡片。og:image 部署上线后需替换为绝对可访问 URL（当前为相对路径，本地预览用） -->
+  <meta property="og:title" content="桂昊 & 冷月霜的婚礼请柬">
+  <meta property="og:description" content="诚邀您出席我们的婚礼，点击查看详情">
+  <meta property="og:image" content="/assets/cover.png">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="music-toggle" class="music-btn" role="button" tabindex="0" aria-label="播放/暂停背景音乐">🎵</div>
+
+  <main>
+    <section class="hero">
+      <img src="/assets/cover.png" alt="桂昊与冷月霜婚礼请柬封面" class="hero-photo">
+    </section>
+
+    <section class="countdown reveal" id="countdown" data-target="2026-10-06T00:00:00+08:00">
+      <p class="eyebrow">COUNTDOWN</p>
+      <div class="countdown-grid">
+        <div class="countdown-item"><strong data-unit="days">00</strong><span>天</span></div>
+        <div class="countdown-item"><strong data-unit="hours">00</strong><span>时</span></div>
+        <div class="countdown-item"><strong data-unit="minutes">00</strong><span>分</span></div>
+        <div class="countdown-item"><strong data-unit="seconds">00</strong><span>秒</span></div>
+      </div>
+      <p class="countdown-label">后，我们步入婚姻殿堂</p>
+    </section>
+
+    <section class="full-image reveal">
+      <img src="/assets/guide-schedule.png" alt="婚礼指南与流程" loading="lazy">
+    </section>
+
+    <section class="gallery reveal" id="gallery">
+      <p class="eyebrow">OUR PHOTOS</p>
+      <h2>我们的瞬间</h2>
+      <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide"><img src="/assets/wedding/photo-1.jpg" alt="婚纱照 1" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-2.jpg" alt="婚纱照 2" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-3.jpg" alt="婚纱照 3" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-4.jpg" alt="婚纱照 4" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-5.jpg" alt="婚纱照 5" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-6.jpg" alt="婚纱照 6" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-7.jpg" alt="婚纱照 7" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-8.jpg" alt="婚纱照 8" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-9.jpg" alt="婚纱照 9" loading="lazy"></div>
+          <div class="carousel-slide"><img src="/assets/wedding/photo-10.jpg" alt="婚纱照 10" loading="lazy"></div>
+        </div>
+        <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="上一张">‹</button>
+        <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="下一张">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <section class="full-image reveal">
+      <img src="/assets/transport.png" alt="交通指南" loading="lazy">
+    </section>
+
+    <section class="full-image reveal">
+      <img src="/assets/accommodation.png" alt="住宿信息" loading="lazy">
+    </section>
+
+    <section class="rsvp reveal" id="rsvp">
+      <p class="eyebrow">RSVP</p>
+      <h2>期待与您相见</h2>
+      <p class="body">请点击下方按钮填写出席回执，方便我们为您安排席位与住宿。</p>
+
+      <a href="https://wj.qq.com/s2/27537216/dux2/" target="_blank" rel="noopener" class="primary rsvp-btn">💌 点击填写出席回执</a>
+    </section>
+
+    <footer>
+      <p>WITH LOVE</p>
+      <strong>桂昊 & 冷月霜</strong>
+      <small>2026 · Wuhan</small>
+    </footer>
+  </main>
+
+  <audio id="bgm" src="/assets/music/wedding-music.mp3" loop preload="none"></audio>
+  <script src="/app.js"></script>
+</body>
+</html>
